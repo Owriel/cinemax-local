@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Estilos globales CineMax */
+@layer base {
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0a0a0a;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #333;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #555;
+  }
+}
+
+@layer components {
+  /* Gradiente de fondo para el Hero Banner */
+  .hero-gradient {
+    background: linear-gradient(
+      to top,
+      #0a0a0a 0%,
+      rgba(10, 10, 10, 0.8) 30%,
+      rgba(10, 10, 10, 0.4) 60%,
+      transparent 100%
+    );
+  }
+
+  /* Efecto hover en tarjetas */
+  .tarjeta-hover {
+    @apply transition-transform duration-300 ease-out;
+  }
+  .tarjeta-hover:hover {
+    @apply scale-105 z-10;
+  }
+}

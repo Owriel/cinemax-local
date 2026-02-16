@@ -1,0 +1,25 @@
+# CineMax Local — Dependencias Backend
+# Instalar con: pip install -r requirements.txt
+
+# Framework web
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+
+# Base de datos
+sqlalchemy==2.0.23
+aiosqlite==0.19.0          # SQLite async para FastAPI
+
+# Validación y configuración
+pydantic==2.5.2
+pydantic-settings==2.1.0   # Carga de variables .env
+python-dotenv==1.0.0
+
+# Cliente HTTP async (para TMDB API)
+httpx==0.25.2
+
+# Utilidades
+python-multipart==0.0.6    # Subida de archivos si se necesita
+aiofiles==23.2.1            # Operaciones de archivo async
+
+# CORS (para que el frontend se conecte)
+# (incluido en FastAPI, solo se configura)

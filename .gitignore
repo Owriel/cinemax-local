@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Base de datos
+backend/data/*.db
+
+# Caché de imágenes
+backend/cache/imagenes/*
+!backend/cache/imagenes/.gitkeep
+
+# Variables de entorno (contienen API keys)
+.env
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
